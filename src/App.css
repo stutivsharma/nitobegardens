@@ -1,0 +1,21 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Yuji Syuku', serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  color: #7a9e65;
+}
+
+#root {
+  min-height: 100vh;
+  background-color: #ffffff;
+}
+
+.App {
+  min-height: 100vh;
+}
+
